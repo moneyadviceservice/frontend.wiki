@@ -1,2 +1,2 @@
-Welcome to the frontend wiki!
+[Adding Dough to a fresh Rails app](Adding-Dough-to-a-fresh-Rails-app)
 
