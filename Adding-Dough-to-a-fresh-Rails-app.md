@@ -1,5 +1,3 @@
-# Installing Dough on a new Rails project
-
 ## Getting everything installed
 
 1. Add the following to your *Gemfile*
