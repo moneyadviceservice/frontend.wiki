@@ -139,7 +139,7 @@
 
 ## Setting up the layout
 
-MAS have an empty template that can be copied as a base layout for MAS projects at <www.moneyadviceservice.org.uk/en/empty>. Sometimes we don't want to include all of the markup etc., but rather just want the additional styles from front end. In that situation, do as follows:
+MAS have an empty template that can be copied as a base layout for MAS projects at <https://www.moneyadviceservice.org.uk/en/empty>. Sometimes we don't want to include all of the markup etc., but rather just want the additional styles from front end. In that situation, do as follows:
 
 1. Change *app/views/layouts/application.html.erb* to this:
 
