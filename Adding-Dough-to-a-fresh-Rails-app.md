@@ -147,22 +147,24 @@ MAS have an empty template that can be copied as a base layout for MAS projects 
     <!DOCTYPE html>
     <html>
     <head>
-      <title>MAS - CIA</title>
+      <title>YOUR APP TITLE</title>
+
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
       <%= stylesheet_link_tag 'dough/assets/stylesheets/basic', media: 'all' %>
       <%= stylesheet_link_tag 'dough/assets/stylesheets/font_files', media: 'all' %>
 
-      <%= render 'layouts/mas_head' %>
+      <% render 'layouts/mas_head' %>
 
-      <!--[if ( gte IE 7 ) & ( lte IE 8 ) & (!IEMobile) ]>
+      <!--[if ( gte IE 7 ) & ( lte IE 8 ) & (!IEMobile) ]-->
         <%= stylesheet_link_tag 'enhanced_fixed', media: 'all' %>
         <script>var responsiveStyle = false;</script>
-      <![endif]-->
+      <!--[endif]-->
 
-      <!--[if ( !IE ) | ( gte IE 9 ) ]><!-->
+      <!--[if ( !IE ) | ( gte IE 9 ) ]-->
         <%= stylesheet_link_tag 'enhanced_responsive', media: 'all' %>
         <script>var responsiveStyle = true;</script>
-      <!--<![endif]-->
+      <!--[endif]-->
 
       <%= csrf_meta_tags %>
     </head>
@@ -171,6 +173,7 @@ MAS have an empty template that can be copied as a base layout for MAS projects 
       <%= yield %>
 
       <%= javascript_include_tag 'requirejs/require', data: { main: javascript_path('application') } %>
+
     </body>
     </html>
     ```
